@@ -1,0 +1,11 @@
+# Node
+node_modules/
+dist/
+.env
+
+# Angular
+frontend/node_modules/
+frontend/dist/
+
+# Archivos de logs
+*.log
